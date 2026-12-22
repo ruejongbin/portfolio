@@ -899,7 +899,7 @@ $('#stage').addEventListener('pointermove',e=>{if(e.pointerType=='touch')return;
 $('#stage').addEventListener('pointerleave',()=>{cx=cy=-1e4;tx=ty=0});
 cv.addEventListener('click',e=>{if(mode!='in')return;at(e);const k=open<0?pick():-1;if(k>=0)show(k);if(e.pointerType=='touch')cx=cy=-1e4});
 
-const start=async()=>{img=await Promise.all(PHOTOS.map(async s=>{const m=new Image();m.src=s;await m.decode();return m}));layout();
+const start=async()=>{const src=location.protocol=='file:'?await new Promise(r=>{const e=document.createElement('script');e.src='photos/covers.js';e.onload=()=>r(window.COVERS||PHOTOS);e.onerror=()=>r(PHOTOS);document.head.append(e)}):PHOTOS;img=await Promise.all(src.map(async s=>{const m=new Image();m.src=s;await m.decode();return m}));layout();
  if(gl){initGL();cv.addEventListener('webglcontextlost',e=>e.preventDefault());cv.addEventListener('webglcontextrestored',initGL)}
  else{document.body.classList.add('nogl');cv.style.backgroundImage=`url(${PHOTOS[1]})`}
  const ro=new ResizeObserver(()=>{layout();first=true;frame(0)});ro.observe($('#stage'));
