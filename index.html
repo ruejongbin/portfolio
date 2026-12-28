@@ -235,6 +235,10 @@ figure{margin:0}
 .cv-sub a{color:var(--blue); text-decoration:none}
 .cv-info{display:flex; justify-content:space-between; gap:24px; align-items:flex-start}
 .cv-photo{width:166px; height:auto; aspect-ratio:425/547; object-fit:cover; border-radius:15px; flex:none; background:var(--s1)}
+.cv-list{display:grid; gap:28px; word-break:keep-all}
+.cv-main a{color:inherit; text-decoration:underline; text-decoration-color:var(--mute); text-decoration-thickness:1px; text-underline-offset:5px} .cv-main a:hover{text-decoration-color:currentColor}
+.cv-list ul{margin:12px 0 0; padding:0 0 0 16px; font:400 15px/1.6 var(--body); letter-spacing:-.01em} .cv-list li+li{margin-top:4px} .cv-list li::marker{color:var(--mute)}
+@media (max-width:809px){ .cv-list br{display:none} }
 .cv-tools{display:flex; gap:12px; flex-wrap:wrap}
 .cv-tools img{width:44px; height:44px; border-radius:10px}
 
@@ -707,9 +711,9 @@ footer a{color:var(--mute); text-decoration:none} footer a:hover{color:var(--ink
         <dt>INFORMATION</dt>
         <dd class="cv-info">
           <div>
-            <p class="cv-main">Yoo Jong Bin (age 24)</p>
+            <p class="cv-main">Yoo Jong Bin (age 25)</p>
             <p class="cv-sub num">010 9341 1436</p>
-            <p class="cv-sub"><a href="mailto:ruejongbin@handong.ac.kr">ruejongbin@handong.ac.kr</a></p>
+            <p class="cv-sub"><a href="mailto:ruejongbin@naver.com">ruejongbin@naver.com</a></p>
           </div>
           
           <img class="cv-photo" src="img/profile.jpg" alt="Profile photo of Yoo Jong Bin" width="166" height="214">
@@ -717,16 +721,70 @@ footer a{color:var(--mute); text-decoration:none} footer a:hover{color:var(--ink
       </div>
       <div class="cv-row">
         <dt>EDUCATION</dt>
-        <dd><p class="cv-main">Handong Global University, School of ICT Entrepreneurship — Global Management / Product Design</p><p class="cv-sub num">2020.03 - 2025.06</p></dd>
+        <dd class="cv-list">
+          <div class="cv-item"><p class="cv-main">한동대학교</p><p class="cv-sub num">2020.03 - 현재 · 졸업예정</p><ul><li>AI융합학부(구 ICT창업학부)</li><li>Global Entrepreneurship / 제품디자인(UX) 복수전공</li></ul></div>
+          <div class="cv-item"><p class="cv-main">위례한빛고등학교</p><p class="cv-sub num">2018.09 - 2019.12 · 고등학교 졸업</p></div>
+          <div class="cv-item"><p class="cv-main">소주한국학교(중국)</p><p class="cv-sub num">2017.03 - 2018.09 · 고등학교 전학</p></div>
+        </dd>
+      </div>
+      <div class="cv-row">
+        <dt>INDUSTRY RESEARCH</dt>
+        <dd class="cv-list">
+          <div class="cv-item"><p class="cv-main"><a href="#moa">LG전자 AIDV 부서 × 한동대학교 산학협력 ‘MOA’</a></p><p class="cv-sub num">2026 · 산학협력</p><ul><li>LG전자 AIDV 부서와 협력해 <br>함께 탄 사람들의 결정과 대화를 돕는 차량용 AI 모더레이터 연구 및 디자인</li><li>아이디어 도출: AI 페르소나 시뮬레이션과 논문 검토로 문제 파악, <br>일상 속 조율 사례에서 공통 원리 추출, <br>시나리오에 적용해 AI의 역할 6가지 정의</li><li>결과물: 천장 레일형 롤러블 디스플레이 콘셉트와 앱 화면 디자인</li></ul></div>
+        </dd>
       </div>
       <div class="cv-row">
         <dt>EXPERIENCE</dt>
-        <dd>
-          <p class="cv-main">Funers Co., Ltd. (official LEGO Education partner) — Intern</p>
-          <p class="cv-sub num">2024.06.30 - 2024.09.01</p>
-          <p class="cv-sub num">2025.01.03 - 2025.02.28</p>
-          <p class="cv-main" style="margin-top:22px">Capstone project<br>Selected for the Pohang Union Technology Holdings startup program (KRW 5M)</p>
-          <p class="cv-sub num">2024.03.01 - 2024.12.10</p>
+        <dd class="cv-list">
+          <div class="cv-item"><p class="cv-main">㈜퓨너스 (레고에듀케이션 공식 파트너사)</p><p class="cv-sub num">2025.01.03 - 2025.02.28 · 전환직 인턴</p><ul><li>교육박람회 현장 운영(포토존 촬영 부스, 입구 안내)</li><li>전국 레고 코딩 대회 FIRST LEGO League 준비 및 운영 보조</li></ul></div>
+          <div class="cv-item"><p class="cv-main">㈜퓨너스 (레고에듀케이션 공식 파트너사)</p><p class="cv-sub num">2024.06.30 - 2024.09.01 · 전환직 인턴</p><ul><li>SNS 마케팅 및 네이버 블로그 콘텐츠 작성</li><li>레고 조립도 8종 제작(Studio 2.0), 인플루언서 의뢰 제작 1건 담당</li><li>삼성 청년 SW 교육(SSAFI) 현장 지원, 사전 회의 준비, 강사와 직원 간 소통 담당</li><li>드림클래스(대학생·중학생 멘토링) 현장 답사(전남대, 성균관대), <br>AI 수업 자료 준비, 강사와 직원 간 소통 담당</li></ul></div>
+        </dd>
+      </div>
+      <div class="cv-row">
+        <dt>TEAM PROJECTS</dt>
+        <dd class="cv-list">
+          <div class="cv-item"><p class="cv-main"><a href="#gabojago">야놀자 트래블 이노베이션 아이디어 공모전 ‘가보자고’</a></p><p class="cv-sub num">2026.06 - 2026.07 · 팀 대표, 4인 팀</p><ul><li>지역 축제와 마라톤을 결합한 관광 패키지 기획 및 출품</li><li>데이터 조사, 현장 러닝 테스트, 코스 설계, 브랜딩, 수익 모델 구성</li></ul></div>
+          <div class="cv-item"><p class="cv-main"><a href="#toss">토스증권 리디자인</a></p><p class="cv-sub num">2025.09 - 2025.10 · 3인 팀</p><ul><li>사용자 리서치 80% 담당. 초기 투자자 38명 설문, 맥락 인터뷰(CI) 2회, FGI 진행</li><li>1차 CI 서기, FGI 관찰자, 2차 CI 진행자 역할 수행</li><li>단순성, 신뢰성, 투명성을 핵심 기준으로 도출하고 <br>초보 투자자를 위한 쉬운 AI 설명 화면 제안</li></ul></div>
+          <div class="cv-item"><p class="cv-main"><a href="#carrot">당근 거래 약속 UX 개선</a></p><p class="cv-sub num">2025.03 - 2025.06 · 4인 팀</p><ul><li>아이디어 100%, 사용자 리서치 25% 담당</li><li>처음 판매하는 사용자 2명 대상 사용성 테스트로 거래 약속 과업의 어려움 확인</li><li>채팅을 오가지 않고 장소와 시간을 정하는 프로토타입 제작</li></ul></div>
+          <div class="cv-item"><p class="cv-main"><a href="#plant">캡스톤 ‘말하는 식물’ (위드플랜트)</a></p><p class="cv-sub num">2024.03 - 2024.12 · 팀장</p><ul><li>독거노인과 떨어져 사는 가족을 잇는 반응형 화분 기획 및 개발</li><li>아이디어 50%, 사용자 리서치 100% 담당. <br>부양자 32명 조사에서 22명(68.8%)의 구매 의향 확인</li><li>포항연합기술지주 창업지원 사업 선정(500만 원 상당), <br>투자사 The Wells Investment 앞 최종 발표</li></ul></div>
+          <div class="cv-item"><p class="cv-main">인간공학 수업 팀 프로젝트</p><p class="cv-sub num">2023 · PM, 6인 팀</p><ul><li>스페인, 인도네시아 학생과 함께한 팀을 영어로 운영하며 <br>코레일 앱 영어 버전 개선안 도출</li></ul></div>
+        </dd>
+      </div>
+      <div class="cv-row">
+        <dt>PERSONAL PROJECTS</dt>
+        <dd class="cv-list">
+          <div class="cv-item"><p class="cv-main">ONE TEAM — 팀플 리더·일정 정하기 앱 서비스</p><p class="cv-sub num">2026.12 - 현재</p><ul><li>팀 프로젝트의 리더 정하기와 시간 정하기를 돕는 앱 서비스 기획 및 UI 디자인</li><li>리더가 후보 시간을 먼저 제시하고 팀원이 표시하면 <br>종합해 정하는 일정 조율 흐름 설계</li><li>Figma로 화면을 디자인하고 AI를 활용해 HTML로 구현 중</li></ul></div>
+          <div class="cv-item"><p class="cv-main">AI 활용 웹 서비스 기획 및 제작</p><p class="cv-sub num">2026.11 - 현재</p><ul><li>성경 앱 ‘말씀’, 찬양팀 협업 웹사이트 ‘함께 쓰는 악보함’, 개인 포트폴리오 웹사이트</li><li>성탄 음악회 영상 초대장(AI 영상, 웹페이지, 지도·캘린더 연결)</li></ul></div>
+          <div class="cv-item"><p class="cv-main"><a href="#shelter">Shelter — 고가 물품 보관용 온습도 관리 기기와 앱</a></p><p class="cv-sub num">2026.03 - 2026.12</p><ul><li>아이디어 100%, 사용자 리서치 100% 담당</li><li>데스크 리서치, UX 전략, 기기 콘셉트, 앱 UI 디자인</li></ul></div>
+          <div class="cv-item"><p class="cv-main"><a href="#crea">CREA — 크리에이티브 팀 브랜딩</a></p><p class="cv-sub num">2026</p><ul><li>Gemini, Midjourney, Higgsfield, Premiere Pro로 가상 협업 브랜딩과 영상 제작</li></ul></div>
+          <div class="cv-item"><p class="cv-main"><a href="#corn">Thunder Eleven 옥수수전 포스터</a></p><p class="cv-sub num">디자인</p><ul><li>포스터 6종의 디자인, 카피, 사진 보정 및 매장 운영 참여</li></ul></div>
+        </dd>
+      </div>
+      <div class="cv-row">
+        <dt>GLOBAL EXPERIENCE</dt>
+        <dd class="cv-list">
+          <div class="cv-item"><p class="cv-main">중국 우루무치, 쑤저우</p><p class="cv-sub num">2004 - 2018 · 약 13년 거주</p><ul><li>4살부터 고등학교 2학년까지 서북부 우루무치와 상하이 인근 쑤저우에서 성장</li><li>한인학교와 중국 현지 학교를 모두 다니며 서로 다른 문화와 교육 환경에 적응</li></ul></div>
+          <div class="cv-item"><p class="cv-main">미국 텍사스주 타일러</p><p class="cv-sub num">초등학교 시절 · 약 1년 거주</p><ul><li>초등학생 때 미국 현지 생활 경험</li></ul></div>
+        </dd>
+      </div>
+      <div class="cv-row">
+        <dt>ACTIVITIES</dt>
+        <dd class="cv-list">
+          <div class="cv-item"><p class="cv-main">THE ANSWER(디앤서) 학회</p><p class="cv-sub num">2025.09부터 · UX 부학회장</p><ul><li>UX 부학회장으로 매주 3~4시간 학회 활동 참여</li><li>신입 학회원 대상 ‘통찰력 기르기’ 스터디 운영(5 Whys, HEV, 도메인 맥락 분석)</li><li>야놀자 트래블 이노베이션 아이디어 공모전 프로젝트 ‘가보자고’ 진행</li><li>전산 동아리와 협업해 <br>한동대학교 픽셀 메타버스 ‘한그라운드(HANGROUND)’ 프로젝트 진행</li><li>2026 홈커밍 &amp; 프로젝트 쇼케이스 행사 진행</li></ul></div>
+          <div class="cv-item"><p class="cv-main">기숙사 RA</p><p class="cv-sub num">2024.09 - 2024.12 · 소통부장</p><ul><li>기숙사별 체육대회 TFT 참여, 기숙사 보드게임 사업 추진</li><li>우산 대여 사업 및 점호 방송 체험 추진</li></ul></div>
+          <div class="cv-item"><p class="cv-main">새내기 섬김이</p><p class="cv-sub num">2024.03 - 2024.12</p><ul><li>새내기 8명의 학교 적응 지원</li></ul></div>
+          <div class="cv-item"><p class="cv-main">공동체리더십훈련</p><p class="cv-sub num">2023.09 - 2023.12 · 팀장</p><ul><li>16주간의 팀 MT, 바비큐, 실외 활동 기획</li><li>새내기 전공설명회 추진, 교내 레크리에이션 업체 ‘크크’ 초대</li></ul></div>
+          <div class="cv-item"><p class="cv-main">봉사 및 동아리</p><p class="cv-sub num">봉사활동</p><ul><li>보평초등학교 도서관 24시간 (2025년 겨울)</li><li>복정초등학교 병설유치원 24시간 (2024년 겨울)</li><li>네임리스(기독교 청소년 캠프) 동아리</li></ul></div>
+          <div class="cv-item"><p class="cv-main">소주한국학교</p><p class="cv-sub num">2017.03 - 2018.09 · 고등학교 시절</p><ul><li>자기주도학습 프로그램 ‘슈퍼스터디’ 회장, 부회장</li><li>한글학교 봉사, 멘토멘티 프로그램</li></ul></div>
+        </dd>
+      </div>
+      <div class="cv-row">
+        <dt>TRAINING &amp; SKILLS</dt>
+        <dd class="cv-list">
+          <div class="cv-item"><p class="cv-main">FDE(Forward Deployed Engineer) 교육</p><p class="cv-sub num">2026 · 교육</p><ul><li>AI를 활용한 프로그램 기획 및 제작</li></ul></div>
+          <div class="cv-item"><p class="cv-main">사용성 테스트(UT), 맥락 인터뷰(CI), FGI, 설문</p><p class="cv-sub num">리서치</p><ul><li>AI 페르소나 시뮬레이션</li></ul></div>
+          <div class="cv-item"><p class="cv-main">Figma, Photoshop, Illustrator, Lightroom, Premiere Pro</p><p class="cv-sub num">디자인</p><ul><li>3D: Blender, Rhino</li></ul></div>
+          <div class="cv-item"><p class="cv-main">Claude, Gemini, Midjourney, Higgsfield</p><p class="cv-sub num">AI</p></div>
         </dd>
       </div>
       <div class="cv-row">
